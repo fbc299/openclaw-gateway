@@ -1,0 +1,12 @@
+{
+  "name": "managed-openclaw",
+  "private": true,
+  "overrides": {
+    "@whiskeysockets/baileys": "file:/vol1/@appcenter/trim.openclaw/vendor/openclaw-patches/dist/whiskeysockets-baileys-7.0.0-rc.9-feiniu.1.tgz",
+    "libsignal": "file:/vol1/@appcenter/trim.openclaw/vendor/openclaw-patches/dist/libsignal-2.0.1-feiniu.1.tgz"
+  },
+  "dependencies": {
+    "curve25519-js": "^0.0.4",
+    "openclaw": "2026.3.13"
+  }
+}
